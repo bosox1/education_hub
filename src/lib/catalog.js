@@ -5,45 +5,60 @@ export { pages }
 export const sections = catalog.sections
 export const materials = catalog.materials
 
-export const SECTION_ORDER = ['nursing', 'dentistry', 'pharmacy']
-export const SECTION_CODES = { nursing: '223', dentistry: '221', pharmacy: '226' }
+export const SECTION_ORDER = ['nursing', 'dentistry', 'pharmacy', 'medicine', 'pediatrics', 'cosmetology', 'rehabilitation']
 
-// Тексти й кольори розділів, яких немає в старому HTML
+// Тексти й кольори розділів. lead: null — розділ ще наповнюється.
 export const SECTION_META = {
   nursing: {
-    slug: 'nursing',
     short: 'Медсестринство',
     lead: 'Маніпуляції з відео та покроковими алгоритмами, підготовка до ЄДКІ, тактична медицина й навчальні модулі колег з Канади.',
-    color: 'bg-nursing', text: 'text-nursing', soft: 'bg-nursing-soft',
-    hex: '#0E7C7B', softHex: '#E1F0EF',
+    hex: '#0E7C7B', softHex: '#E1F0EF', icon: 'nursing',
   },
   dentistry: {
-    slug: 'dentistry',
     short: 'Стоматологія',
     lead: 'Клініко-лабораторні етапи ортопедичних конструкцій, відбитки, артикулятори, цифрові протоколи та подкасти.',
-    color: 'bg-dentistry', text: 'text-dentistry', soft: 'bg-dentistry-soft',
-    hex: '#2F5DA8', softHex: '#E4EBF6',
+    hex: '#2F5DA8', softHex: '#E4EBF6', icon: 'dentistry',
   },
   pharmacy: {
-    slug: 'pharmacy',
     short: 'Фармація',
     lead: 'Експрес-методи ідентифікації, лабораторні досліди з органічної хімії, фармацевтична опіка та культура сервісу в аптеці.',
-    color: 'bg-pharmacy', text: 'text-pharmacy', soft: 'bg-pharmacy-soft',
-    hex: '#B26F12', softHex: '#F6ECDD',
+    hex: '#B26F12', softHex: '#F6ECDD', icon: 'pharmacy',
+  },
+  medicine: {
+    short: 'Медицина',
+    lead: null,
+    hex: '#5B4BA0', softHex: '#ECE9F6', icon: 'medicine',
+  },
+  pediatrics: {
+    short: 'Педіатрія',
+    lead: null,
+    hex: '#2F7D3B', softHex: '#E3F1E5', icon: 'pediatrics',
+  },
+  cosmetology: {
+    short: 'Косметологія',
+    lead: null,
+    hex: '#A8437A', softHex: '#F6E6EF', icon: 'cosmetology',
+  },
+  rehabilitation: {
+    short: 'Терапія та реабілітація',
+    lead: null,
+    hex: '#4A6E86', softHex: '#E4ECF1', icon: 'rehabilitation',
   },
 }
 
-export const CONTACTS = {
-  email: 'college@ifnmu.edu.ua',
-  phone: '+38 0342 53 02 03',
-  phoneHref: 'tel:+380342530203',
-  address: 'м. Івано-Франківськ, вул. Галицька, 2',
-  map: 'https://goo.gl/maps/gQ7YLqAjXkmaRfe1A',
+export const UNIVERSITY = {
+  name: 'Івано-Франківський національний медичний університет',
+  site: 'https://ifnmu.edu.ua/uk/',
+  phone: '(0342) 53-32-95',
+  phoneHref: 'tel:+380342533295',
+  address: 'вул. Галицька, 2, м. Івано-Франківськ',
+  map: 'https://maps.google.com/?q=%D0%86%D0%A4%D0%9D%D0%9C%D0%A3+%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D1%8C%D0%BA%D0%B0+2+%D0%86%D0%B2%D0%B0%D0%BD%D0%BE-%D0%A4%D1%80%D0%B0%D0%BD%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA',
+  // Соцмережі університету (як на linktr.ee/ifnmu); порядок = порядок у футері
   social: [
-    { name: 'Instagram', href: 'https://www.instagram.com/collegeifnmu/' },
-    { name: 'Facebook', href: 'https://www.facebook.com/collegeifnmu/' },
-    { name: 'Telegram', href: 'https://t.me/collegeifnmu' },
-    { name: 'YouTube', href: 'https://youtu.be/2pyi5pXK-Pw' },
+    { name: 'Facebook', href: 'https://www.facebook.com/ifnmu.edu.ua/' },
+    { name: 'Instagram', href: 'https://www.instagram.com/ifnmu_official' },
+    { name: 'YouTube', href: 'https://www.youtube.com/channel/UCkK6tqrB0tUivA05HCPT5oA' },
+    { name: 'X', href: 'https://x.com/ifnmu_official' },
   ],
 }
 
@@ -71,6 +86,9 @@ export function itemTags(item) {
   if (item.external || item.flavor === 'tccc') tags.push('Зовнішній ресурс')
   return tags
 }
+
+/** Перелік назв розділів у родовому відмінку для текстів */
+export const SECTION_LIST_TEXT = 'медсестринства, стоматології, фармації, медицини, педіатрії, косметології, терапії та реабілітації'
 
 export const FILTERS = [
   { key: 'all', label: 'Усе' },

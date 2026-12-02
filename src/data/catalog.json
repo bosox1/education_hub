@@ -3,7 +3,6 @@
   "nursing": {
    "key": "nursing",
    "name": "Медсестринство",
-   "code": "223",
    "items": [
     {
      "href": "/material/page81",
@@ -42,15 +41,6 @@
      "material": "page2"
     },
     {
-     "href": "/material/page3",
-     "external": false,
-     "title": "Забір крові з вени на біохімію",
-     "subtitle": "Забір венозної крові лабораторного дослідження",
-     "image": null,
-     "flavor": null,
-     "material": "page3"
-    },
-    {
      "href": "/material/page4",
      "external": false,
      "title": "Техніка проведення послаблювальної (олійної) клізми",
@@ -76,15 +66,6 @@
      "image": null,
      "flavor": null,
      "material": "index6"
-    },
-    {
-     "href": "/material/index7",
-     "external": false,
-     "title": "Забір сечі за Нечипоренком",
-     "subtitle": "",
-     "image": null,
-     "flavor": null,
-     "material": "index7"
     },
     {
      "href": "/material/page10",
@@ -455,42 +436,6 @@
      "flavor": "tccc"
     },
     {
-     "href": "/material/page24",
-     "external": false,
-     "title": "Роль і завдання медсестри при проведенні вакцинації",
-     "subtitle": "",
-     "image": "/media/eduHubPages/img/page24_banner.png",
-     "flavor": null,
-     "material": "page24"
-    },
-    {
-     "href": "/material/page40",
-     "external": false,
-     "title": "Сучасні ресурси для особистого та професійного розвитку медичної сестри",
-     "subtitle": "",
-     "image": "/media/eduHubPages/img/page24_banner.png",
-     "flavor": null,
-     "material": "page40"
-    },
-    {
-     "href": "/material/page25",
-     "external": false,
-     "title": "Сучасні аспекти освіти в медсестринстві",
-     "subtitle": "",
-     "image": "/media/eduHubPages/img/page24_banner.png",
-     "flavor": null,
-     "material": "page25"
-    },
-    {
-     "href": "/material/page26",
-     "external": false,
-     "title": "Створення безпечного середовища для медичних сестер в структурі паліативної допомоги",
-     "subtitle": "",
-     "image": "/media/eduHubPages/img/page24_banner.png",
-     "flavor": null,
-     "material": "page26"
-    },
-    {
      "href": "/material/page27",
      "external": false,
      "title": "Сучасний підхід до консультування перед проведенням колоноскопії",
@@ -516,15 +461,6 @@
      "image": "/media/eduHubPages/img/page24_banner.png",
      "flavor": null,
      "material": "page29"
-    },
-    {
-     "href": "/material/page30",
-     "external": false,
-     "title": "Школа вакцинації для медсестер ( 3 частини)",
-     "subtitle": "",
-     "image": "/media/eduHubPages/img/page24_banner.png",
-     "flavor": null,
-     "material": "page30"
     },
     {
      "href": "/material/page31",
@@ -1056,7 +992,6 @@
   "dentistry": {
    "key": "dentistry",
    "name": "Стоматологія",
-   "code": "221",
    "items": [
     {
      "href": "/hub/dentistry/podcasts",
@@ -1229,7 +1164,6 @@
   "pharmacy": {
    "key": "pharmacy",
    "name": "Фармація",
-   "code": "226",
    "items": [
     {
      "href": "/material/pharm-page18",
@@ -1463,6 +1397,30 @@
     "Тому авторство навчальних блоків ми вказуємо в кожному блоці окремо.",
     "Дякуємо всім за участь! Ми відкриті до співпраці. Запрошуємо."
    ]
+  },
+  "medicine": {
+   "key": "medicine",
+   "name": "Медицина",
+   "items": [],
+   "intro": []
+  },
+  "pediatrics": {
+   "key": "pediatrics",
+   "name": "Педіатрія",
+   "items": [],
+   "intro": []
+  },
+  "cosmetology": {
+   "key": "cosmetology",
+   "name": "Косметологія",
+   "items": [],
+   "intro": []
+  },
+  "rehabilitation": {
+   "key": "rehabilitation",
+   "name": "Терапія та реабілітація",
+   "items": [],
+   "intro": []
   }
  },
  "materials": {
@@ -1487,20 +1445,6 @@
    "desc": "Оснащення: стерильні: шприци (10-20мл), голки для внутрішньовенних ін’єкцій, ватні кульки, серветки, пінцет в дезінфікуючому розчині, лоток. Гумові рукавички, маска, захисні окуляри/екран, водонепроникний фартух, спирт е…",
    "videos": 1,
    "thumb": "https://i.ytimg.com/vi/0aGZc0aY_GQ/hqdefault.jpg",
-   "algorithm": true,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
-   ]
-  },
-  "page3": {
-   "id": "page3",
-   "legacy": "eduHubPages/page3.html",
-   "title": "Забір крові з вени на біохімію",
-   "desc": "Оснащення: Стерильні: шприци (10-20 мл), голки для внутрішньовенних ін’єкцій, ватні кульки, серветки, пінцет в дезінфікуючому розчині, лоток. Гумові рукавички, маска, захисні окуляри/екран, водонепроникний фартух, спирт …",
-   "videos": 1,
-   "thumb": "https://i.ytimg.com/vi/RlJfLwfLjxg/hqdefault.jpg",
    "algorithm": true,
    "lang": "uk",
    "files": 0,
@@ -1560,20 +1504,6 @@
    "desc": "Оснащення: Система для сифонної клізми: два стерильні товсті шлункові зонди (діаметром 0,8-1 см), сполучених скляною трубкою (закруглений кінець одного зонда зрізаний); скляна лійка 0,5-1 л, вода кімнатної температури аб…",
    "videos": 1,
    "thumb": "https://i.ytimg.com/vi/vQU_1sR4Xc4/hqdefault.jpg",
-   "algorithm": true,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
-   ]
-  },
-  "index7": {
-   "id": "index7",
-   "legacy": "eduHubPages/index7.html",
-   "title": "Забір сечі за нечипоренком",
-   "desc": "Оснащення.: скляна посудина міскістю 200 мл, етикетка-направлення.",
-   "videos": 1,
-   "thumb": "https://i.ytimg.com/vi/O1JnHDJeakI/hqdefault.jpg",
    "algorithm": true,
    "lang": "uk",
    "files": 0,
@@ -1765,51 +1695,6 @@
    ],
    "image": "/media/img/myhailo.png"
   },
-  "page24": {
-   "id": "page24",
-   "legacy": "eduHubPages/page24.html",
-   "title": "Роль і завдання медсестри при проведенні вакцинації",
-   "desc": "Олександра Палагіцька (викладачка КЗВО «Львівська медична академія ім. Андрея Крупинського», медична сестра - магістр, менеджерка освітніх програм для медсестер, засновниця та організаторка сніданків для медсестер, засту…",
-   "videos": 1,
-   "thumb": "https://i.ytimg.com/vi/TW7vhfFxmnY/hqdefault.jpg",
-   "algorithm": false,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
-   ],
-   "image": "/media/eduHubPages/img/page24_banner.png"
-  },
-  "page25": {
-   "id": "page25",
-   "legacy": "eduHubPages/page25.html",
-   "title": "Сучасні аспекти освіти в медсестринстві",
-   "desc": "Олександра Палагіцька (викладачка КЗВО «Львівська медична академія ім. Андрея Крупинського», медична сестра - магістр, менеджерка освітніх програм для медсестер, засновниця та організаторка сніданків для медсестер, засту…",
-   "videos": 1,
-   "thumb": "https://i.ytimg.com/vi/XpMJE-xAaC4/hqdefault.jpg",
-   "algorithm": false,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
-   ],
-   "image": "/media/eduHubPages/img/page24_banner.png"
-  },
-  "page26": {
-   "id": "page26",
-   "legacy": "eduHubPages/page26.html",
-   "title": "Створення безпечного середовища для медичних сестер в структурі паліативної допомоги",
-   "desc": "Олександра Палагіцька (викладачка КЗВО «Львівська медична академія ім. Андрея Крупинського», медична сестра - магістр, менеджерка освітніх програм для медсестер, засновниця та організаторка сніданків для медсестер, засту…",
-   "videos": 1,
-   "thumb": "https://i.ytimg.com/vi/g93taICsnBg/hqdefault.jpg",
-   "algorithm": false,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
-   ],
-   "image": "/media/eduHubPages/img/page24_banner.png"
-  },
   "page27": {
    "id": "page27",
    "legacy": "eduHubPages/page27.html",
@@ -1847,21 +1732,6 @@
    "desc": "Олександра Палагіцька (викладачка КЗВО «Львівська медична академія ім. Андрея Крупинського», медична сестра - магістр, менеджерка освітніх програм для медсестер, засновниця та організаторка сніданків для медсестер, засту…",
    "videos": 1,
    "thumb": "https://i.ytimg.com/vi/gF4bHiHePpE/hqdefault.jpg",
-   "algorithm": false,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
-   ],
-   "image": "/media/eduHubPages/img/page24_banner.png"
-  },
-  "page30": {
-   "id": "page30",
-   "legacy": "eduHubPages/page30.html",
-   "title": "Школа вакцинації для медсестер ( 3 частини)",
-   "desc": "Олександра Палагіцька (викладачка КЗВО «Львівська медична академія ім. Андрея Крупинського», медична сестра - магістр, менеджерка освітніх програм для медсестер, засновниця та організаторка сніданків для медсестер, засту…",
-   "videos": 3,
-   "thumb": "https://i.ytimg.com/vi/v5p5_xLlxFw/hqdefault.jpg",
    "algorithm": false,
    "lang": "uk",
    "files": 0,
@@ -2004,21 +1874,6 @@
     "nursing"
    ],
    "image": "/media/img/gmka.jpg"
-  },
-  "page40": {
-   "id": "page40",
-   "legacy": "eduHubPages/page40.html",
-   "title": "Сучасні ресурси для особистого та професійного розвитку медичної сестри",
-   "desc": "Олександра Палагіцька (викладачка КЗВО «Львівська медична академія ім. Андрея Крупинського», медична сестра - магістр, менеджерка освітніх програм для медсестер, засновниця та організаторка сніданків для медсестер, засту…",
-   "videos": 1,
-   "thumb": "https://i.ytimg.com/vi/IakUXWEDbLE/hqdefault.jpg",
-   "algorithm": false,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
-   ],
-   "image": "/media/eduHubPages/img/page24_banner.png"
   },
   "page41": {
    "id": "page41",

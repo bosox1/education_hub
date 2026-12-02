@@ -9,7 +9,7 @@ export default {
         ink: '#1A1F24',
         muted: '#5B666E',
         line: '#D6DDDF',
-        brand: { DEFAULT: '#7E2A2C', dark: '#5E1D1F', soft: '#F3E7E6' },
+        brand: { DEFAULT: '#B3121D', dark: '#8C0E17', soft: '#F8E6E7' },
         nursing: { DEFAULT: '#0E7C7B', soft: '#E1F0EF' },
         dentistry: { DEFAULT: '#2F5DA8', soft: '#E4EBF6' },
         pharmacy: { DEFAULT: '#B26F12', soft: '#F6ECDD' },

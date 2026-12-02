@@ -2,8 +2,9 @@ import { useMemo } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import MaterialRow from '../components/MaterialRow'
 import { SearchInput } from '../components/Search'
-import { FILTERS, SECTION_CODES, SECTION_META, SECTION_ORDER, normalize, plural, sections } from '../lib/catalog'
+import { FILTERS, SECTION_META, SECTION_ORDER, normalize, plural, sections } from '../lib/catalog'
 import { useTitle } from '../lib/useTitle'
+import { SectionDot } from '../components/SectionMark'
 
 export default function Section() {
   const { section } = useParams()
@@ -48,21 +49,34 @@ export default function Section() {
           <nav aria-label="Навігація" className="text-sm text-muted">
             <Link to="/hub" className="hover:text-ink hover:underline">Освітній хаб</Link>
           </nav>
-          <div className="mt-4 flex items-center gap-3">
-            <span className={`code-tag ${meta.color} text-[13px]`}>{SECTION_CODES[section]}</span>
-            <span className="text-muted">спеціальність</span>
-          </div>
-          <h1 className="mt-3 font-display text-4xl font-semibold leading-tight tracking-[-0.01em] sm:text-5xl" style={{ color: meta.hex }}>
+          <h1 className="mt-4 font-display text-4xl font-semibold leading-tight tracking-[-0.01em] sm:text-5xl" style={{ color: meta.hex }}>
             {meta.short}
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-muted">{meta.lead}</p>
-          <p className="mt-3 max-w-2xl text-[15px] text-muted">
-            Блоки створили викладачі коледжу та партнери, авторство вказане в кожному блоці.{' '}
-            <Link to="/authors" className="underline underline-offset-2 hover:text-ink">Про авторів</Link>
-          </p>
+          {meta.lead && <p className="mt-4 max-w-2xl text-lg text-muted">{meta.lead}</p>}
+          {data.items.length > 0 && (
+            <p className="mt-3 max-w-2xl text-[15px] text-muted">
+              Блоки створили викладачі ІФНМУ, фахового медичного коледжу та партнери, авторство вказане в кожному блоці.{' '}
+              <Link to="/authors" className="underline underline-offset-2 hover:text-ink">Про авторів</Link>
+            </p>
+          )}
         </div>
       </section>
 
+      {data.items.length === 0 ? (
+        <section className="wrap mt-10">
+          <div className="max-w-2xl rounded-xl border border-line bg-white p-6 sm:p-8">
+            <h2 className="font-display text-xl font-semibold">Розділ наповнюється</h2>
+            <p className="mt-2 text-muted">Навчальні блоки з напряму «{meta.short}» з’являться тут найближчим часом. Поки можна переглянути інші розділи.</p>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {SECTION_ORDER.filter((k) => k !== section && sections[k].items.length).map((k) => (
+                <Link key={k} to={`/hub/${k}`} className="inline-flex items-center gap-2 rounded-full border border-line px-3.5 py-1.5 hover:border-ink/40">
+                  <SectionDot section={k} />{SECTION_META[k].short}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : (
       <section className="wrap mt-8 grid gap-10 lg:grid-cols-[16rem_1fr]">
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <SearchInput id="section-search" size="md" value={q} onChange={(v) => update({ q: v })} placeholder={`Пошук у розділі`} />
@@ -82,7 +96,7 @@ export default function Section() {
             <p className="text-sm text-muted">Інші напрями</p>
             {SECTION_ORDER.filter((k) => k !== section).map((k) => (
               <Link key={k} to={`/hub/${k}`} className="mt-2 flex items-center gap-2 hover:underline">
-                <span className={`code-tag ${SECTION_META[k].color}`}>{SECTION_CODES[k]}</span>
+                <SectionDot section={k} />
                 {SECTION_META[k].short}
               </Link>
             ))}
@@ -107,6 +121,7 @@ export default function Section() {
           )}
         </div>
       </section>
+      )}
     </div>
   )
 }

@@ -8,7 +8,6 @@ import Podcasts from './pages/Podcasts'
 import About from './pages/About'
 import Authors from './pages/Authors'
 import Nmt from './pages/Nmt'
-import Vacancies from './pages/Vacancies'
 import Tccc from './pages/Tccc'
 import NotFound from './pages/NotFound'
 
@@ -24,7 +23,6 @@ export default function App() {
         <Route path="about" element={<About />} />
         <Route path="authors" element={<Authors />} />
         <Route path="nmt" element={<Nmt />} />
-        <Route path="vacancies" element={<Vacancies />} />
         <Route path="tccc" element={<Tccc />} />
         <Route path="*" element={<NotFound />} />
       </Route>

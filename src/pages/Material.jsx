@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
-import { SECTION_CODES, SECTION_META, itemTags, materials, sections } from '../lib/catalog'
+import { SECTION_META, itemTags, materials, sections } from '../lib/catalog'
 import { useTitle } from '../lib/useTitle'
 import NotFound from './NotFound'
+import { SectionDot } from '../components/SectionMark'
 
 export default function Material() {
   const { id } = useParams()
@@ -59,7 +60,7 @@ export default function Material() {
             <Link to="/hub" className="hover:text-ink hover:underline">Освітній хаб</Link>
             <span aria-hidden="true">/</span>
             <Link to={`/hub/${sectionKey}`} className="inline-flex items-center gap-1.5 hover:text-ink hover:underline">
-              <span className={`code-tag ${meta.color}`}>{SECTION_CODES[sectionKey]}</span>
+              <SectionDot section={sectionKey} />
               {meta.short}
             </Link>
           </nav>

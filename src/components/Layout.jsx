@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
-import { CONTACTS, SECTION_META, SECTION_ORDER, STUDENT_GUIDE, SECTION_CODES } from '../lib/catalog'
+import { SECTION_META, SECTION_ORDER, STUDENT_GUIDE, UNIVERSITY, sections } from '../lib/catalog'
+import { SectionDot } from './SectionMark'
 
 const NAV = [
   { to: '/nmt', label: 'НМТ' },
-  { to: '/vacancies', label: 'Вакансії' },
+  { to: '/authors', label: 'Автори' },
   { to: '/about', label: 'Про коледж' },
 ]
 
@@ -35,7 +36,7 @@ function HubMenu({ onNavigate }) {
         </svg>
       </button>
       {open && (
-        <div className="absolute right-0 top-full z-50 mt-2 w-72 rounded-lg border border-line bg-white p-2 shadow-[0_12px_32px_-12px_rgba(26,31,36,.25)]">
+        <div className="absolute right-0 top-full z-50 mt-2 w-80 rounded-lg border border-line bg-white p-2 shadow-[0_12px_32px_-12px_rgba(26,31,36,.25)]">
           <Link to="/hub" onClick={onNavigate} className="block rounded-md px-3 py-2 hover:bg-paper">
             <span className="font-medium">Про хаб</span>
             <span className="block text-sm text-muted">Для кого і як влаштований</span>
@@ -43,8 +44,9 @@ function HubMenu({ onNavigate }) {
           <div className="my-1 border-t border-line" />
           {SECTION_ORDER.map((k) => (
             <Link key={k} to={`/hub/${k}`} onClick={onNavigate} className="flex items-center gap-3 rounded-md px-3 py-2 hover:bg-paper">
-              <span className={`code-tag ${SECTION_META[k].color}`}>{SECTION_CODES[k]}</span>
+              <SectionDot section={k} />
               <span className="font-medium">{SECTION_META[k].short}</span>
+              {sections[k].items.length === 0 && <span className="ml-auto text-xs text-muted">готується</span>}
             </Link>
           ))}
         </div>
@@ -64,12 +66,8 @@ function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/75">
       <div className="wrap flex h-16 items-center gap-4">
-        <Link to="/" className="flex min-w-0 items-center gap-3">
-          <img src="/media/img/logo.png" alt="" className="h-10 w-10 shrink-0 object-contain" />
-          <span className="min-w-0 leading-tight">
-            <span className="block truncate text-[15px] font-semibold">Фаховий медичний коледж</span>
-            <span className="block text-[13px] text-muted">ІФНМУ</span>
-          </span>
+        <Link to="/" className="shrink-0" aria-label="IFNMU Education Hub — на головну">
+          <img src="/media/img/hub-logo.png" alt="IFNMU Education Hub" width="1009" height="316" className="h-10 w-auto sm:h-11" />
         </Link>
 
         <nav className="ml-auto hidden items-center gap-1 lg:flex" aria-label="Головне меню">
@@ -105,7 +103,7 @@ function Header() {
             <Link to="/hub" className="border-b border-line py-3 font-display text-xl font-semibold">Освітній хаб</Link>
             {SECTION_ORDER.map((k) => (
               <Link key={k} to={`/hub/${k}`} className="flex items-center gap-3 border-b border-line py-3 pl-1">
-                <span className={`code-tag ${SECTION_META[k].color}`}>{SECTION_CODES[k]}</span>
+                <SectionDot section={k} />
                 {SECTION_META[k].short}
               </Link>
             ))}
@@ -123,32 +121,36 @@ function Header() {
 function Footer() {
   return (
     <footer className="mt-24 bg-ink text-white/80">
-      <div className="wrap grid gap-10 py-14 md:grid-cols-[1.3fr_1fr_1fr]">
+      <div className={`wrap grid gap-10 py-14 ${UNIVERSITY.social.length ? 'md:grid-cols-[1.4fr_1fr_1fr]' : 'md:grid-cols-[1.4fr_1fr]'}`}>
         <div>
-          <div className="flex items-center gap-3">
-            <img src="/media/img/logo.png" alt="" className="h-12 w-12 rounded-full bg-white object-contain p-0.5" />
-            <p className="font-display text-lg font-semibold leading-tight text-white">Фаховий медичний<br />коледж ІФНМУ</p>
-          </div>
-          <p className="mt-4 max-w-sm text-[15px]">
-            Структурний підрозділ <a className="underline underline-offset-2 hover:text-white" href="https://ifnmu.edu.ua/uk/" target="_blank" rel="noopener">Івано-Франківського національного медичного університету</a>.
+          <a href={UNIVERSITY.site} target="_blank" rel="noopener" className="inline-flex items-center gap-4">
+            <span className="grid h-14 w-14 shrink-0 place-items-center rounded-lg bg-white p-1.5">
+              <img src="/media/img/hub-emblem.png" alt="" className="h-full w-full object-contain" />
+            </span>
+            <span className="font-display text-lg font-semibold leading-tight text-white">Івано-Франківський національний<br className="hidden sm:block" /> медичний університет</span>
+          </a>
+          <p className="mt-4 max-w-md text-[15px]">
+            IFNMU Education Hub — відкритий освітній ресурс університету для студентів медичних і фармацевтичних спеціальностей.
           </p>
         </div>
         <div className="space-y-2 text-[15px]">
           <p className="mb-3 font-semibold text-white">Контакти</p>
-          <a className="block hover:text-white" href={`mailto:${CONTACTS.email}`}>{CONTACTS.email}</a>
-          <a className="block hover:text-white" href={CONTACTS.phoneHref}>{CONTACTS.phone}</a>
-          <a className="block hover:text-white" href={CONTACTS.map} target="_blank" rel="noopener">{CONTACTS.address}</a>
+          <a className="block hover:text-white" href={UNIVERSITY.map} target="_blank" rel="noopener">{UNIVERSITY.address}</a>
+          <a className="block hover:text-white" href={UNIVERSITY.phoneHref}>{UNIVERSITY.phone}</a>
+          <a className="block hover:text-white" href={UNIVERSITY.site} target="_blank" rel="noopener">ifnmu.edu.ua</a>
         </div>
-        <div className="space-y-2 text-[15px]">
-          <p className="mb-3 font-semibold text-white">Ми в мережах</p>
-          {CONTACTS.social.map((s) => (
-            <a key={s.name} className="block hover:text-white" href={s.href} target="_blank" rel="noopener">{s.name}</a>
-          ))}
-        </div>
+        {UNIVERSITY.social.length > 0 && (
+          <div className="space-y-2 text-[15px]">
+            <p className="mb-3 font-semibold text-white">Ми в мережах</p>
+            {UNIVERSITY.social.map((s) => (
+              <a key={s.name} className="block hover:text-white" href={s.href} target="_blank" rel="noopener">{s.name}</a>
+            ))}
+          </div>
+        )}
       </div>
       <div className="border-t border-white/10">
         <div className="wrap flex flex-wrap justify-between gap-2 py-5 text-[13px] text-white/50">
-          <p>© {new Date().getFullYear()} Фаховий медичний коледж ІФНМУ</p>
+          <p>© {new Date().getFullYear()} {UNIVERSITY.name}</p>
           <Link to="/authors" className="hover:text-white">Автори освітнього хабу</Link>
         </div>
       </div>

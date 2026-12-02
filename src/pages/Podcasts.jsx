@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { SECTION_CODES, SECTION_META, pages } from '../lib/catalog'
+import { SECTION_META, pages } from '../lib/catalog'
+import { SectionDot } from '../components/SectionMark'
 import { useTitle } from '../lib/useTitle'
 
 const episodes = pages.podcasts
@@ -29,7 +30,7 @@ export default function Podcasts() {
           <Link to="/hub" className="hover:text-ink hover:underline">Освітній хаб</Link>
           <span aria-hidden="true">/</span>
           <Link to="/hub/dentistry" className="inline-flex items-center gap-1.5 hover:text-ink hover:underline">
-            <span className={`code-tag ${meta.color}`}>{SECTION_CODES.dentistry}</span>Стоматологія
+            <SectionDot section="dentistry" />Стоматологія
           </Link>
         </nav>
 

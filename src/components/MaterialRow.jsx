@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
-import { SECTION_CODES, SECTION_META, itemImage, itemTags, materials } from '../lib/catalog'
+import { SECTION_META, itemImage, itemTags, materials } from '../lib/catalog'
+import { SectionDot } from './SectionMark'
 
 function Placeholder({ item, accent }) {
   const m = item.material ? materials[item.material] : null
@@ -37,9 +38,9 @@ export default function MaterialRow({ item, sectionKey, showSections = false, qu
       </div>
       <div className="min-w-0 flex-1">
         {showSections && (
-          <div className="mb-1.5 flex flex-wrap gap-1">
+          <div className="mb-1 flex flex-wrap gap-x-3 gap-y-1">
             {item.sections.map((s) => (
-              <span key={s} className={`code-tag ${SECTION_META[s].color}`} title={SECTION_META[s].short}>{SECTION_CODES[s]}</span>
+              <span key={s} className="inline-flex items-center gap-1.5 text-[13px] text-muted"><SectionDot section={s} className="h-2 w-2" />{SECTION_META[s].short}</span>
             ))}
           </div>
         )}

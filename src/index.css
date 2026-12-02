@@ -9,8 +9,8 @@
     font-size: 17px;
     line-height: 1.6;
   }
-  ::selection { background: #7E2A2C; color: #fff; }
-  :focus-visible { outline: 3px solid #7E2A2C; outline-offset: 2px; border-radius: 3px; }
+  ::selection { background: #B3121D; color: #fff; }
+  :focus-visible { outline: 3px solid #B3121D; outline-offset: 2px; border-radius: 3px; }
   h1, h2, h3 { text-wrap: balance; }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
@@ -27,11 +27,6 @@
     @apply inline-flex items-center gap-2 rounded-md border border-ink/20 px-4 py-2.5 font-medium text-ink no-underline transition-colors hover:border-ink hover:bg-white;
   }
 
-  /* Позначка спеціальності: кольоровий «ковпачок» з кодом */
-  .code-tag {
-    @apply inline-flex items-center rounded-[4px] px-1.5 py-0.5 font-display text-[11px] font-semibold leading-none text-white;
-  }
-
   /* ---------- Текст матеріалу (HTML зі старого сайту) ---------- */
   .doc { @apply text-[17px] leading-[1.7] text-ink; }
   .doc > * + * { margin-top: 1rem; }
@@ -42,16 +37,16 @@
   .doc ul { @apply list-disc pl-6; }
   .doc ol { @apply list-decimal pl-6; }
   .doc li + li { margin-top: 0.35rem; }
-  .doc li::marker { color: var(--accent, #7E2A2C); }
+  .doc li::marker { color: var(--accent, #B3121D); }
   .doc b, .doc strong { @apply font-semibold; }
   .doc > b { @apply block; margin-top: 1.5rem; }
   .doc a:not(.btn) {
-    color: var(--accent, #7E2A2C);
+    color: var(--accent, #B3121D);
     @apply underline decoration-1 underline-offset-[3px] hover:decoration-2;
     overflow-wrap: anywhere;
   }
   .doc a.btn {
-    background: var(--accent, #7E2A2C);
+    background: var(--accent, #B3121D);
     @apply mr-2 mt-3 max-w-full whitespace-normal hover:brightness-90;
   }
   .doc img { @apply h-auto max-w-full rounded-md border border-line bg-white; max-height: 34rem; }
@@ -70,7 +65,7 @@
   .doc table { @apply w-full border-collapse text-[15px] leading-normal; min-width: 40rem; }
   .doc th {
     @apply sticky top-0 border-b-2 bg-white px-4 py-3 text-left align-bottom text-[13px] font-semibold text-muted;
-    border-bottom-color: var(--accent, #7E2A2C);
+    border-bottom-color: var(--accent, #B3121D);
   }
   .doc td { @apply border-t border-line px-4 py-3 align-top; }
   .doc td[rowspan] {

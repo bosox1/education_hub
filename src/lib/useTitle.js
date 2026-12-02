@@ -1,9 +1,9 @@
 import { useEffect } from 'react'
 
-const BASE = 'Фаховий медичний коледж ІФНМУ'
+const BASE = 'IFNMU Education Hub'
 
 export function useTitle(title) {
   useEffect(() => {
-    document.title = title ? `${title} — ${BASE}` : `${BASE} — Освітній хаб`
+    document.title = title ? `${title} — ${BASE}` : `${BASE} — навчальні ресурси ІФНМУ`
   }, [title])
 }

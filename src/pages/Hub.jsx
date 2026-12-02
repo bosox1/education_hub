@@ -1,22 +1,34 @@
 import { Link } from 'react-router-dom'
 import DirectionCards from '../components/DirectionCards'
 import { HubSearch } from '../components/Search'
-import { pages } from '../lib/catalog'
 import { useTitle } from '../lib/useTitle'
 
-const hub = pages.hub
+const AUDIENCE = [
+  'Студенти Івано-Франківського національного медичного університету',
+  'Студенти фахового медичного коледжу ІФНМУ',
+  'Студенти інших закладів медичної та фармацевтичної освіти',
+  'Усі, хто прагне поглибити знання, вдосконалити практичні навички та використовувати сучасні освітні ресурси у сфері охорони здоров’я',
+]
+
+const ABOUT = [
+  'IFNMU Education Hub – відкритий освітній ресурс Івано-Франківського національного медичного університету, створений для підтримки навчання, самостійної підготовки та розвитку професійних компетентностей у галузі охорони здоров’я.',
+  'Платформа об’єднує навчальні матеріали, відео, практичні алгоритми, тестові завдання, клінічні випадки та інші освітні ресурси, що допомагають студентам поглиблювати знання, вдосконалювати практичні навички й ефективніше готуватися до освітніх та професійних викликів.',
+  'Освітній хаб розвивається як простір відкритого доступу до знань, у якому навчальні матеріали систематизовані за освітніми напрямами та доступні для використання незалежно від місця перебування і часу.',
+  'Мета IFNMU Education Hub — розширювати можливості навчання, підтримувати самостійну освітню діяльність студентів та сприяти розвитку сучасної медичної освіти.',
+]
 
 export default function Hub() {
-  useTitle('Освітній хаб')
+  useTitle('Про освітній хаб')
   return (
     <>
       <section className="wrap pt-12 lg:pt-16">
-        <h1 className="font-display text-[2.6rem] font-semibold leading-[0.95] tracking-[-0.02em] text-brand sm:text-6xl lg:text-7xl">
-          Освітній хаб
+        <h1 className="font-display font-semibold uppercase leading-[0.95] tracking-[-0.02em] text-brand">
+          <span className="block text-5xl sm:text-6xl lg:text-7xl">IFNMU</span>
+          <span className="block text-[1.65rem] sm:text-4xl lg:text-[2.6rem]">Education Hub</span>
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-muted">
-          Віртуальні навчальні блоки фахового медичного коледжу ІФНМУ: відео й алгоритми маніпуляцій, тестові завдання,
-          підготовка до ЄДКІ, посібники з тактичної медицини та віртуальна симуляція.
+          Навчальні матеріали IFNMU Education Hub – відео, алгоритми практичних навичок, тестові завдання, матеріали для підготовки до ЄДКІ,
+          посібники та ресурси з віртуальної симуляції для студентів різних освітніх напрямів.
         </p>
         <div className="mt-8 max-w-3xl">
           <HubSearch />
@@ -27,33 +39,26 @@ export default function Hub() {
         <DirectionCards />
       </section>
 
-      <section className="wrap mt-20 grid gap-12 lg:grid-cols-[1fr_1.2fr]">
+      <section className="wrap mt-20 grid gap-12 lg:grid-cols-[1fr_1.25fr]">
         <div>
           <h2 className="font-display text-2xl font-semibold">Для кого цей хаб</h2>
           <ul className="mt-5 space-y-3">
-            {hub.audience.map((a) => (
+            {AUDIENCE.map((a) => (
               <li key={a} className="flex gap-3 text-[17px]">
                 <span className="mt-[0.55em] h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
-                <span>{a[0].toUpperCase() + a.slice(1)}</span>
+                <span>{a}</span>
               </li>
             ))}
           </ul>
           <Link to="/authors" className="btn-ghost mt-8">Хто створив матеріали</Link>
         </div>
 
-        <figure className="rounded-xl border border-line bg-white p-6 sm:p-8">
-          <blockquote className="text-[17px] leading-relaxed sm:text-lg">
-            <span className="float-left -mt-2 mr-2 font-display text-6xl leading-none text-brand" aria-hidden="true">“</span>
-            {hub.quote}
-          </blockquote>
-          <figcaption className="mt-6 flex items-center gap-4 border-t border-line pt-5">
-            <img src={hub.quotePhoto} alt="" className="h-14 w-14 rounded-full object-cover" />
-            <span>
-              <span className="block font-semibold">Олександр Бульбук</span>
-              <span className="block text-sm text-muted">Директор фахового медичного коледжу ІФНМУ</span>
-            </span>
-          </figcaption>
-        </figure>
+        <div className="rounded-xl border border-line bg-white p-6 sm:p-8">
+          <h2 className="font-display text-xl font-semibold uppercase tracking-[-0.01em] text-brand">IFNMU Education Hub</h2>
+          <div className="mt-4 space-y-4 text-[17px] leading-relaxed">
+            {ABOUT.map((p) => <p key={p}>{p}</p>)}
+          </div>
+        </div>
       </section>
     </>
   )

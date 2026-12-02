@@ -1,6 +1,6 @@
-# Освітній хаб — Фаховий медичний коледж ІФНМУ
+# IFNMU Education Hub
 
-Новий сайт коледжу й освітнього хабу на React 18 + Vite 5 + Tailwind CSS 3.
+Освітній хаб Івано-Франківського національного медичного університету на React 18 + Vite 5 + Tailwind CSS 3.
 Замінює старий HTML-сайт (репозиторій `obulbuk07/eduhub`): увесь контент перенесено, старі адреси `*.html` перенаправляються на нові.
 
 ## Запуск
@@ -28,20 +28,21 @@ node scripts/copy-podcasts.mjs ../eduhub
 
 | Адреса | Що там |
 |---|---|
-| `/` | Головна коледжу |
+| `/` | Головна: IFNMU Education Hub, пошук, розділи |
 | `/hub` | Про освітній хаб, пошук по всіх матеріалах |
-| `/hub/nursing`, `/hub/dentistry`, `/hub/pharmacy` | Розділи з пошуком і фільтрами (відео, алгоритм, англійською) |
+| `/hub/<розділ>` | Розділи з пошуком і фільтрами: `nursing`, `dentistry`, `pharmacy`, `medicine`, `pediatrics`, `cosmetology`, `rehabilitation` |
 | `/hub/dentistry/podcasts` | Подкасти з плеєром |
 | `/material/<id>` | Окремий навчальний блок |
-| `/about`, `/authors`, `/nmt`, `/vacancies`, `/tccc` | Про коледж, автори, НМТ, вакансії, курс TCCC |
+| `/about`, `/authors`, `/nmt`, `/tccc` | Про коледж, автори, НМТ, курс TCCC |
 
 ## Де що лежить
 
 ```
 src/
   data/catalog.json    розділи хабу й список матеріалів (назви, теги, обкладинки)
-  data/pages.json      тексти «Про коледж», «Автори», НМТ, вакансії, подкасти
-  lib/catalog.js       кольори розділів, контакти, пошук, посилання на Student Guide
+  data/pages.json      автори, НМТ, подкасти, фото головної
+  data/about.js        текст сторінки «Про коледж»
+  lib/catalog.js       розділи (назви, кольори, описи), контакти університету, пошук
   pages/               сторінки
   components/          шапка/футер, рядок матеріалу, пошук, слайдер
 public/
@@ -60,6 +61,10 @@ scripts/
    таблиці — у `<div class="table-wrap"><table>…</table></div>`.
 2. Додайте запис у `src/data/catalog.json` → `materials` і блок у потрібний розділ `sections.<розділ>.items`
    (`href: "/material/<id>"`, `material: "<id>"`, `title`, `subtitle`, `image`).
+
+Новий розділ: додайте ключ у `SECTION_ORDER` і `SECTION_META` (`src/lib/catalog.js`) та порожній розділ у `catalog.json` → `sections`.
+Поки в розділі немає блоків, він показується як «Матеріали готуються». Фото для картки розділу — `pages.json` → `home.banners.<розділ>`
+(розділи з фото показуються великими картками, без фото — компактним рядком).
 
 Конвертер перезаписує `catalog.json`, `pages.json` і `public/content`, тому після ручних правок його вже не запускайте.
 
