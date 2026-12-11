@@ -12,6 +12,11 @@ function Placeholder({ item, accent }) {
           <path d="M21 3v7h7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
           <text x="18" y="27" textAnchor="middle" fontSize="8" fontWeight="700" fill="currentColor" fontFamily="system-ui, sans-serif">PDF</text>
         </svg>
+      ) : m?.link ? (
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <path d="M15 8H9a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h15a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          <path d="M20 6h8v8M28 6L16 18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
       ) : m?.algorithm ? (
         <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
           <rect x="6" y="5" width="22" height="25" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />

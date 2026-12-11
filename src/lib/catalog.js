@@ -84,7 +84,7 @@ export function itemTags(item) {
   if (m?.pdf) tags.push('PDF')
   else if (m?.files) tags.push('Файли')
   if (m?.lang === 'en' || item.flavor === 'canada') tags.push('English')
-  if (item.external || item.flavor === 'tccc') tags.push('Зовнішній ресурс')
+  if (item.external || item.flavor === 'tccc' || m?.link) tags.push('Зовнішній ресурс')
   return tags
 }
 
