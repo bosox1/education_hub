@@ -194,15 +194,6 @@
      "material": "page19"
     },
     {
-     "href": "/material/page20",
-     "external": false,
-     "title": "Догляд за ВУХАМИ. Закрапування вушних крапель",
-     "subtitle": "Проведення туалету зовнішнього вуха(сухий та вологий способи",
-     "image": null,
-     "flavor": null,
-     "material": "page20"
-    },
-    {
      "href": "/material/canada-page12",
      "external": false,
      "title": "Caring for patients with Stroke",
@@ -1401,13 +1392,294 @@
   "medicine": {
    "key": "medicine",
    "name": "Медицина",
-   "items": [],
+   "items": [
+    {
+     "href": "/material/page18",
+     "external": false,
+     "title": "Базові реанімаційні заходи",
+     "subtitle": "Базові реанімаційні заходи «BASIC LIFE SUPPORT» (базова підтримка життєдіяльності)",
+     "image": null,
+     "flavor": null,
+     "material": "page18"
+    },
+    {
+     "href": "/material/page21",
+     "external": false,
+     "title": "Advanced Trauma Life Support (ATLS, надання медичної допомоги при травмах)",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page21"
+    },
+    {
+     "href": "/material/page53",
+     "external": false,
+     "title": "Як повідомити погані новини родині пацієнта",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page53"
+    },
+    {
+     "href": "/material/academ",
+     "external": false,
+     "title": "Про академічну доброчесність в ІФНМУ",
+     "subtitle": "",
+     "image": "/media/img/education.webp",
+     "flavor": null,
+     "material": "academ"
+    },
+    {
+     "href": "/material/page22",
+     "external": false,
+     "title": "Інтерв'ю з професором Михайлом Пустовойтом",
+     "subtitle": "",
+     "image": "/media/img/myhailo.png",
+     "flavor": null,
+     "material": "page22"
+    },
+    {
+     "href": "/material/page19",
+     "external": false,
+     "title": "Алгоритм використання АЗД",
+     "subtitle": "",
+     "image": null,
+     "flavor": null,
+     "material": "page19"
+    },
+    {
+     "href": "/material/page34",
+     "external": false,
+     "title": "Травма в автокатастрофі: як правильно зняти шолом | ATLS",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page34"
+    },
+    {
+     "href": "/material/page35",
+     "external": false,
+     "title": "Як правильно накласти тазовий бандаж | ATLS",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page35"
+    },
+    {
+     "href": "/material/page36",
+     "external": false,
+     "title": "Як правильно накладати турнікет",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page36"
+    },
+    {
+     "href": "/material/page37",
+     "external": false,
+     "title": "Як виконати конікотомію",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page37"
+    },
+    {
+     "href": "/material/page38",
+     "external": false,
+     "title": "Як зупинити кровотечу і врятувати життя",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page38"
+    },
+    {
+     "href": "/material/page39",
+     "external": false,
+     "title": "Перша медична допомога при травмах ока в умовах війни",
+     "subtitle": "",
+     "image": "/media/img/gmka.jpg",
+     "flavor": null,
+     "material": "page39"
+    },
+    {
+     "href": "/material/page41",
+     "external": false,
+     "title": "Підготовка голкотримача",
+     "subtitle": "",
+     "image": null,
+     "flavor": null,
+     "material": "page41"
+    },
+    {
+     "href": "/material/page77",
+     "external": false,
+     "title": "Національний портал з імунізації",
+     "subtitle": "",
+     "image": "/media/img/national_imun.jpg",
+     "flavor": null,
+     "material": "page77"
+    },
+    {
+     "href": "/material/page79",
+     "external": false,
+     "title": "Медична сестра з розширеними повноваженнями на первинній ланці",
+     "subtitle": "",
+     "image": "/media/img/swiss_banner.jpg",
+     "flavor": null,
+     "material": "page79"
+    },
+    {
+     "href": "/material/page80",
+     "external": false,
+     "title": "Симуляційні підходи в медичній освіті: міжнародний досвід",
+     "subtitle": "",
+     "image": "/media/img/swiss_banner.jpg",
+     "flavor": null,
+     "material": "page80"
+    },
+    {
+     "href": "/material/page84",
+     "external": false,
+     "title": "Людяність та емпатія в охороні здоров’я",
+     "subtitle": "",
+     "image": "/media/img/swiss_banner.jpg",
+     "flavor": null,
+     "material": "page84"
+    },
+    {
+     "href": "/material/page82",
+     "external": false,
+     "title": "Надання екстреної медичної допомоги на догоспітальному етапі",
+     "subtitle": "",
+     "image": "/media/img/page82try.jpg",
+     "flavor": null,
+     "material": "page82"
+    },
+    {
+     "href": "/material/page83",
+     "external": false,
+     "title": "Курс тактичної медицини",
+     "subtitle": "",
+     "image": "/media/img/tacticalMedecine.jpg",
+     "flavor": null,
+     "material": "page83"
+    },
+    {
+     "href": "/material/page85",
+     "external": false,
+     "title": "Визначено модуля Юнга кісткової тканини",
+     "subtitle": "",
+     "image": "/media/img/page90.png",
+     "flavor": null,
+     "material": "page85"
+    }
+   ],
    "intro": []
   },
   "pediatrics": {
    "key": "pediatrics",
    "name": "Педіатрія",
-   "items": [],
+   "items": [
+    {
+     "href": "/material/page77",
+     "external": false,
+     "title": "Національний портал з імунізації",
+     "subtitle": "",
+     "image": "/media/img/national_imun.jpg",
+     "flavor": null,
+     "material": "page77"
+    },
+    {
+     "href": "/material/page79",
+     "external": false,
+     "title": "Медична сестра з розширеними повноваженнями на первинній ланці",
+     "subtitle": "",
+     "image": "/media/img/swiss_banner.jpg",
+     "flavor": null,
+     "material": "page79"
+    },
+    {
+     "href": "/material/page80",
+     "external": false,
+     "title": "Симуляційні підходи в медичній освіті: міжнародний досвід",
+     "subtitle": "",
+     "image": "/media/img/swiss_banner.jpg",
+     "flavor": null,
+     "material": "page80"
+    },
+    {
+     "href": "/material/page84",
+     "external": false,
+     "title": "Людяність та емпатія в охороні здоров’я",
+     "subtitle": "",
+     "image": "/media/img/swiss_banner.jpg",
+     "flavor": null,
+     "material": "page84"
+    },
+    {
+     "href": "/material/page82",
+     "external": false,
+     "title": "Надання екстреної медичної допомоги на догоспітальному етапі",
+     "subtitle": "",
+     "image": "/media/img/page82try.jpg",
+     "flavor": null,
+     "material": "page82"
+    },
+    {
+     "href": "/material/page83",
+     "external": false,
+     "title": "Курс тактичної медицини",
+     "subtitle": "",
+     "image": "/media/img/tacticalMedecine.jpg",
+     "flavor": null,
+     "material": "page83"
+    },
+    {
+     "href": "/material/page85",
+     "external": false,
+     "title": "Визначено модуля Юнга кісткової тканини",
+     "subtitle": "",
+     "image": "/media/img/page90.png",
+     "flavor": null,
+     "material": "page85"
+    },
+    {
+     "href": "/material/page73",
+     "external": false,
+     "title": "Одягання стерильного халату та стерильних рукавиць операційною сестрою",
+     "subtitle": "",
+     "image": "/media/img/hirurg.jpg",
+     "flavor": null,
+     "material": "page73"
+    },
+    {
+     "href": "/material/page78",
+     "external": false,
+     "title": "Венепункція",
+     "subtitle": "",
+     "image": "/media/img/hirurg.jpg",
+     "flavor": null,
+     "material": "page78"
+    },
+    {
+     "href": "/material/page75",
+     "external": false,
+     "title": "Навчання, медична освіта та професійний обмін для розвитку охорони здоров'я в Україні в умовах війни",
+     "subtitle": "",
+     "image": "/media/img/navchannya-medichna-osvita.jpg",
+     "flavor": null,
+     "material": "page75"
+    },
+    {
+     "href": "/material/page76",
+     "external": false,
+     "title": "Anima",
+     "subtitle": "",
+     "image": "/media/img/anima.jpg",
+     "flavor": null,
+     "material": "page76"
+    }
+   ],
    "intro": []
   },
   "cosmetology": {
@@ -1479,7 +1751,8 @@
    "sections": [
     "nursing",
     "dentistry",
-    "pharmacy"
+    "pharmacy",
+    "medicine"
    ],
    "image": "/media/img/education.webp"
   },
@@ -1634,7 +1907,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ]
   },
   "page19": {
@@ -1648,21 +1922,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
-   ]
-  },
-  "page20": {
-   "id": "page20",
-   "legacy": "eduHubPages/page20.html",
-   "title": "Advanced Trauma Life Support (ATLS, надання медичної допомоги при травмах)",
-   "desc": "ATLS вважається світовим стандартом для медиків, які надають допомогу пацієнтам з травмою. Його мета – навчити медичний персонал базовому і стандартизованому підходу лікування пацієнтів з травмою, чітких алгоритмів і прі…",
-   "videos": 10,
-   "thumb": "https://i.ytimg.com/vi/yJYXUutnP5g/hqdefault.jpg",
-   "algorithm": false,
-   "lang": "uk",
-   "files": 0,
-   "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ]
   },
   "page21": {
@@ -1676,7 +1937,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -1691,7 +1953,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/myhailo.png"
   },
@@ -1796,7 +2059,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -1811,7 +2075,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -1826,7 +2091,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -1841,7 +2107,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -1856,7 +2123,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -1871,7 +2139,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -1886,7 +2155,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ]
   },
   "page42": {
@@ -2054,7 +2324,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine"
    ],
    "image": "/media/img/gmka.jpg"
   },
@@ -2324,7 +2595,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "pediatrics"
    ],
    "image": "/media/img/hirurg.jpg"
   },
@@ -2339,7 +2611,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "pediatrics"
    ],
    "image": "/media/img/navchannya-medichna-osvita.jpg"
   },
@@ -2356,7 +2629,8 @@
    "sections": [
     "nursing",
     "dentistry",
-    "pharmacy"
+    "pharmacy",
+    "pediatrics"
    ],
    "image": "/media/img/anima.jpg"
   },
@@ -2373,7 +2647,9 @@
    "sections": [
     "nursing",
     "dentistry",
-    "pharmacy"
+    "pharmacy",
+    "medicine",
+    "pediatrics"
    ],
    "image": "/media/img/national_imun.jpg"
   },
@@ -2388,7 +2664,8 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "pediatrics"
    ],
    "image": "/media/img/hirurg.jpg"
   },
@@ -2403,7 +2680,9 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine",
+    "pediatrics"
    ],
    "image": "/media/img/swiss_banner.jpg"
   },
@@ -2418,7 +2697,9 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine",
+    "pediatrics"
    ],
    "image": "/media/img/swiss_banner.jpg"
   },
@@ -2448,7 +2729,9 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine",
+    "pediatrics"
    ],
    "image": "/media/img/page82try.jpg"
   },
@@ -2463,7 +2746,9 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine",
+    "pediatrics"
    ],
    "image": "/media/img/tacticalMedecine.jpg"
   },
@@ -2478,7 +2763,9 @@
    "lang": "uk",
    "files": 1,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine",
+    "pediatrics"
    ],
    "image": "/media/img/swiss_banner.jpg"
   },
@@ -2493,7 +2780,9 @@
    "lang": "uk",
    "files": 0,
    "sections": [
-    "nursing"
+    "nursing",
+    "medicine",
+    "pediatrics"
    ],
    "image": "/media/img/page90.png"
   },
