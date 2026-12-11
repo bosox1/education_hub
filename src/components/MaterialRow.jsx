@@ -6,7 +6,13 @@ function Placeholder({ item, accent }) {
   const m = item.material ? materials[item.material] : null
   return (
     <div className="flex h-full w-full items-center justify-center" style={{ background: accent.softHex, color: accent.hex }}>
-      {m?.algorithm ? (
+      {m?.pdf ? (
+        <svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true">
+          <path d="M8 3h13l7 7v25H8z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+          <path d="M21 3v7h7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+          <text x="18" y="27" textAnchor="middle" fontSize="8" fontWeight="700" fill="currentColor" fontFamily="system-ui, sans-serif">PDF</text>
+        </svg>
+      ) : m?.algorithm ? (
         <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
           <rect x="6" y="5" width="22" height="25" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />
           <path d="M11 12h12M11 17h12M11 22h8" stroke="currentColor" strokeWidth="2" />

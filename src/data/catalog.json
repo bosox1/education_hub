@@ -1095,7 +1095,7 @@
      "href": "/material/stom-page10",
      "external": false,
      "title": "Виробнича практика",
-     "subtitle": "",
+     "subtitle": "Щоденник/звіт виробничої практики для друку",
      "image": null,
      "flavor": null,
      "material": "stom-page10"
@@ -1104,7 +1104,7 @@
      "href": "/material/stom-page11",
      "external": false,
      "title": "Переддипломна практика",
-     "subtitle": "",
+     "subtitle": "Щоденник/звіт переддипломної практики для друку",
      "image": null,
      "flavor": null,
      "material": "stom-page11"
@@ -3450,6 +3450,7 @@
    "algorithm": false,
    "lang": "uk",
    "files": 0,
+   "pdf": true,
    "sections": [
     "dentistry"
    ]
@@ -3464,6 +3465,7 @@
    "algorithm": false,
    "lang": "uk",
    "files": 0,
+   "pdf": true,
    "sections": [
     "dentistry"
    ]

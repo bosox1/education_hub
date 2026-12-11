@@ -81,7 +81,8 @@ export function itemTags(item) {
   if (item.flavor === 'podcasts') tags.push('Аудіо')
   if (m?.videos) tags.push(m.videos > 1 ? `${m.videos} відео` : 'Відео')
   if (m?.algorithm) tags.push('Алгоритм')
-  if (m?.files) tags.push('Файли')
+  if (m?.pdf) tags.push('PDF')
+  else if (m?.files) tags.push('Файли')
   if (m?.lang === 'en' || item.flavor === 'canada') tags.push('English')
   if (item.external || item.flavor === 'tccc') tags.push('Зовнішній ресурс')
   return tags
