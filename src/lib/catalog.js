@@ -48,7 +48,7 @@ export const SECTION_META = {
 
 export const UNIVERSITY = {
   name: 'Івано-Франківський національний медичний університет',
-  site: 'https://ifnmu.edu.ua/uk/',
+  site: 'https://ifnmu.edu.ua/',
   phone: '(0342) 53-32-95',
   phoneHref: 'tel:+380342533295',
   address: 'вул. Галицька, 2, м. Івано-Франківськ',
